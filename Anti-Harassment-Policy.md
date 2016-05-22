@@ -1,3 +1,5 @@
+# Lighten Anti-Harassment Policy
+
 Lighten is dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form. 
 
 ##### This code of conduct applies to all Lighten spaces both online and off, public and private, including Slack Channels, hack nights, etc. Anyone who violates this code of conduct may be sanctioned or expelled from these spaces at the discretion of the Core Team.
