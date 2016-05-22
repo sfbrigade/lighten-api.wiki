@@ -7,7 +7,7 @@ Lighten is dedicated to providing a harassment-free experience for everyone. We 
 Some Lighten spaces may have additional rules in place, which will be made clearly available to participants. Participants are responsible for knowing and abiding by these rules. 
 Harassment includes: 
 
-* Offensive comments related to gender, gender identity and expression, sexual orientation, disability, mental illness, neuro(a)typicality, physical appearance, body size, age, race, national origin, religion, or social class.
+* Offensive comments related to gender, gender identity and expression, sexual orientation, disability, mental illness, neuro(a)typicality, physical appearance, body size, age, race, national origin, religion, social class, or any other attribute that is not relevant to one's quality of work and participation.
 * Unwelcome comments regarding a person’s lifestyle choices and practices, including those related to food, health, parenting, drugs, and employment. 
 * Deliberate “outing” of any aspect of a person’s identity without their consent except as necessary to protect vulnerable people from intentional abuse. 
 * Deliberate misgendering or use of ‘dead’ or rejected names. 
