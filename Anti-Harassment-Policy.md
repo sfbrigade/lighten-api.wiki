@@ -37,7 +37,7 @@ Harassment includes:
 
 * Publication of non-harassing private communication.   
    
-
+<br>
 Lighten prioritizes marginalized people’s safety over privileged people’s comfort. Core Team will not act on complaints regarding: 
 	
 * ‘Reverse’ -isms, including ‘reverse racism,’ ‘reverse sexism,’ and ‘cisphobia’ 
