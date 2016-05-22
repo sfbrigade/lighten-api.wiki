@@ -8,46 +8,28 @@ Some Lighten spaces may have additional rules in place, which will be made clear
 Harassment includes: 
 
 * Offensive comments related to gender, gender identity and expression, sexual orientation, disability, mental illness, neuro(a)typicality, physical appearance, body size, age, race, national origin, religion, or social class.
-
 * Unwelcome comments regarding a person’s lifestyle choices and practices, including those related to food, health, parenting, drugs, and employment. 
-
 * Deliberate “outing” of any aspect of a person’s identity without their consent except as necessary to protect vulnerable people from intentional abuse. 
-
 * Deliberate misgendering or use of ‘dead’ or rejected names. 
-
 * Gratuitous or off-topic sexual images or behaviour in spaces where they’re not appropriate. 
-
 * Physical contact and simulated physical contact (eg, textual descriptions like “*hug*” or “*backrub*”) without consent or after a request to stop. 
-
 * Deliberate intimidation and/or threats of violence. 
-
 * Incitement of violence towards any individual, including encouraging a person to commit suicide or to engage in self-harm. 
-
 * Stalking and/or following. 
-
 * Harassing photography or recording, including logging online activity for harassment purposes. 
-
 * Trolling, insulting/derogatory comments, and personal or political attacks.
-
 * Unwelcome sexual attention. 
-
 * Pattern of inappropriate social contact, such as requesting/assuming inappropriate levels of intimacy with others. 
-
 * Sustained disruption of discussion.	
-
 * Continued one-on-one communication after requests to cease. 
-
 * Publication of non-harassing private communication.   
    
 <br>
 Lighten prioritizes marginalized people’s safety over privileged people’s comfort. Core Team will not act on complaints regarding: 
 	
 * ‘Reverse’ -isms, including ‘reverse racism,’ ‘reverse sexism,’ and ‘cisphobia’ 
-	
 * Reasonable communication of boundaries, such as “leave me alone,” “go away,” or “I’m not discussing this with you” 
-	
 * Communicating in a ‘tone’ you don’t find congenial 
-	
 * Criticizing racist, sexist, cissexist, or otherwise oppressive behavior or assumptions 
 
 ##Reporting
