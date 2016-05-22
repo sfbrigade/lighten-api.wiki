@@ -27,6 +27,8 @@ Harassment includes:
 
 * Harassing photography or recording, including logging online activity for harassment purposes. 
 
+* Trolling, insulting/derogatory comments, and personal or political attacks.
+
 * Unwelcome sexual attention. 
 
 * Pattern of inappropriate social contact, such as requesting/assuming inappropriate levels of intimacy with others. 
