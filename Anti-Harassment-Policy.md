@@ -44,4 +44,7 @@ We will respect confidentiality requests for the purpose of protecting victims o
 Participants asked to stop any harassing behavior are expected to comply immediately. 
 If a participant engages in harassing behavior, Core Team may take any action they deem appropriate, up to and including expulsion from all Lighten spaces and identification of the participant as a harasser to other Lighten members, organizations, or the general public.
 
+<br>
+----
+
 *This anti-harassment policy is based on the example policy from the Geek Feminism wiki, created by the Geek Feminism community at http://geekfeminism.wikia.com/wiki/Community_anti-harassment/Policy*
