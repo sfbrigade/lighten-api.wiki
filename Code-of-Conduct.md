@@ -24,6 +24,7 @@ Examples of unacceptable behavior include:
 * Hijacking discussions or work time and re-centering energy and attention on outside or personal topics
 * Public or private harassment as described in our [Anti-Harassment Policy] (https://github.com/sfbrigade/lighten/wiki/Anti-Harassment-Policy)
 * Other conduct which could reasonably be considered disruptive or inappropriate in a professional setting
+* [Rules-Lawyering](https://en.wikipedia.org/wiki/Rules_lawyer) when receiving disciplinary action. 
 
 ## Our Responsibilities
 
